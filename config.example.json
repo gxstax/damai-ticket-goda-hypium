@@ -1,0 +1,21 @@
+{
+  "login": {
+    "account": "",
+    "password": ""
+  },
+  "app": {
+    "package_name": "com.damai",
+    "activity_name": ".MainActivity",
+    "stop_timeout": 30
+  },
+  "device": {
+    "sn": "",
+    "platform_version": ""
+  },
+  "target": {
+    "keyword": "",
+    "session": "",
+    "seat": "",
+    "ticket_holders": []
+  }
+}
